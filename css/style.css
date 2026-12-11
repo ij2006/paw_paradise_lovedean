@@ -44,7 +44,7 @@
   --shadow-warm:  0 2px 8px rgba(184,115,51,0.10), 0 8px 28px rgba(184,115,51,0.14), 0 24px 52px rgba(184,115,51,0.09);
 
   --max-width:    1100px;
-  --section-gap:  88px;
+  --section-gap:  44px;
 }
 
 /* ── Dark mode tokens ────────────────────────── */
@@ -1142,7 +1142,7 @@ button:focus-visible {
 }
 
 @media (max-width: 768px) {
-  :root { --section-gap: 64px; }
+  :root { --section-gap: 36px; }
 }
 
 @media (max-width: 480px) {
@@ -1522,3 +1522,24 @@ main li a:not(.btn),
 /* Accessibility button on hover/open: dark text on amber */
 .a11y-trigger:hover, .a11y-trigger[aria-expanded="true"] { color: #111; }
 .back-to-top:hover { color: #111; }
+
+/* No little line before the small section labels (e.g. "South Downs National Park, Hampshire") */
+.section-label::before { display: none !important; }
+
+/* Back-to-back sections with the same background: no double gap between them */
+.requirements-section + .parking-section,
+.reactive-section + .about-section { padding-top: 0; }
+
+/* Accessibility button: icon hidden on larger screens; on phones a small round button in the
+   bottom-left corner (the back-to-top button is bottom-right) so it doesn't cover buttons and text */
+.a11y-icon { display: none; }
+@media (max-width: 768px) {
+  .a11y-widget { left: 14px; right: auto; bottom: 14px; }
+  .a11y-trigger { width: 46px; height: 46px; padding: 0; border-radius: 50%; justify-content: center; }
+  .a11y-icon { display: block; }
+  .a11y-trigger-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+
+/* Gallery: "Show more" */
+.gallery-item.gi-more { display: none !important; }
+.gallery-more-wrap { text-align: center; margin-top: 28px; }

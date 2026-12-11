@@ -10,8 +10,8 @@
   <link rel="apple-touch-icon" href="../images/pp-touch-180.png" />
   <link rel="manifest" href="../site.webmanifest" />
   <meta name="theme-color" content="#1C3D28" />
-  <link rel="stylesheet" href="../css/style.css?v=24" />
-  <link rel="stylesheet" href="../css/booking.css?v=17" />
+  <link rel="stylesheet" href="../css/style.css?v=26" />
+  <link rel="stylesheet" href="../css/booking.css?v=18" />
 <script>(function(){var t=localStorage.getItem('pp-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Paw Paradise Lovedean" />
@@ -60,7 +60,6 @@
     <!-- PAGE HERO -->
     <section class="page-hero">
       <div class="container">
-        <span class="section-label">Book online</span>
         <h1>Booking & sessions</h1>
         <p>We keep things simple, flexible and fair. Choose your session, pick your time and you're good to go.</p>
       </div>
@@ -82,7 +81,6 @@
     <!-- PRICING TIERS -->
     <section class="pricing-section">
       <div class="container">
-        <span class="section-label">Pricing</span>
         <h2>Dogs per booking & pricing</h2>
         <p>We offer two simple options:</p>
         <div class="pricing-grid">
@@ -143,7 +141,6 @@
         <div class="gift-inner">
           <div class="gift-icon">🎁</div>
           <div class="gift-text">
-            <span class="section-label">Gift certificates</span>
             <h2>Give a dog a field day</h2>
             <p>A gift certificate covers 2 sessions: £24 for 1-4 dogs, or £30 for 5-8 dogs. The recipient can use them any time within 12 months. <a href="book.html?session=all" data-book="all">Buy a gift certificate</a>.</p>
           </div>
@@ -154,7 +151,6 @@
     <!-- WHAT TO BRING -->
     <section class="bring-section">
       <div class="container">
-        <span class="section-label">Before you arrive</span>
         <h2>What to bring</h2>
         <div class="bring-grid">
           <div class="bring-card bring-card--dark clickable-card" onclick="window.location.href='information.html'">
@@ -189,38 +185,34 @@
       </div>
     </section>
 
-    <!-- REQUIREMENTS -->
+    <!-- REQUIREMENTS + CARS & PARKING (side by side on wider screens) -->
     <section class="requirements-section">
       <div class="container">
-        <div class="requirements-inner card">
-          <h3>Before you book: dog requirements</h3>
-          <ul class="icon-list">
-            <li>We welcome dogs of all ages</li>
-            <li>All dogs must be up to date with vaccinations and worming, or have valid titer test results. Kennel cough vaccination is strongly recommended</li>
-            <li>Dogs in season are welcome</li>
-            <li>Dogs must be monitored by someone at all times</li>
-            <li>XL Bullies and other listed breeds are welcome. Please ensure you comply with current legislation</li>
-            <li>Maximum 8 dogs per booking</li>
-          </ul>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- CARS & PARKING -->
-    <section class="parking-section">
-      <div class="container">
-        <div class="parking-card card">
-          <div class="parking-icon">🚗</div>
-          <div>
-            <h2>Cars & parking</h2>
-            <p>To keep access safe and the lane clear:</p>
+        <div class="req-park-grid">
+          <div class="requirements-inner card">
+            <h3>Before you book: dog requirements</h3>
             <ul class="icon-list">
-              <li>A maximum of 2 cars is allowed for any booking</li>
-              <li>All cars must park inside the gate in the designated parking area</li>
-              <li>There is no parking outside on the lane or verge</li>
+              <li>We welcome dogs of all ages</li>
+              <li>All dogs must be up to date with vaccinations and worming, or have valid titer test results. Kennel cough vaccination is strongly recommended</li>
+              <li>Dogs in season are welcome</li>
+              <li>Dogs must be monitored by someone at all times</li>
+              <li>XL Bullies and other listed breeds are welcome. Please ensure you comply with current legislation</li>
+              <li>Maximum 8 dogs per booking</li>
             </ul>
-            <p>Please arrange to arrive in no more than two vehicles per session.</p>
+
+          </div>
+          <div class="parking-card card">
+            <div class="parking-icon">🚗</div>
+            <div>
+              <h2>Cars & parking</h2>
+              <p>To keep access safe and the lane clear:</p>
+              <ul class="icon-list">
+                <li>A maximum of 2 cars is allowed for any booking</li>
+                <li>All cars must park inside the gate in the designated parking area</li>
+                <li>There is no parking outside on the lane or verge</li>
+              </ul>
+              <p>Please arrange to arrive in no more than two vehicles per session.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -229,7 +221,6 @@
     <!-- OPERATING HOURS -->
     <section class="session-times-section">
       <div class="container">
-        <span class="section-label">Opening hours</span>
         <h2>When we're open</h2>
         <p>Sessions can be booked within the following hours. Last session must end by closing time.</p>
         <div class="session-times-grid">
@@ -265,7 +256,6 @@
     <!-- BOOK NOW -->
     <section class="booking-widget-section" id="booking-widget">
       <div class="container">
-        <span class="section-label">Ready to book?</span>
         <h2>Choose your session</h2>
         <div class="dark-notice" role="note">
           <svg class="dark-notice-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
@@ -329,7 +319,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="../js/config.js"></script>
   <script src="../js/auth.js?v=5"></script>
-  <script src="../js/main.js?v=3"></script>
+  <script src="../js/main.js?v=4"></script>
   <script src="../js/privacy-modal.js?v=12"></script>
   <script src="../js/card-effects.js"></script>
   <button class="back-to-top" id="back-to-top" aria-label="Back to top">
@@ -341,7 +331,7 @@
     btt.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
   </script>
   <script src="../js/theme.js"></script>
-  <script src="../js/accessibility.js"></script>
+  <script src="../js/accessibility.js?v=2"></script>
   <script src="../js/horses-modal.js"></script>
   <script src="../js/booking-handoff.js?v=2"></script>
 </body>

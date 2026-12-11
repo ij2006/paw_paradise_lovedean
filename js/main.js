@@ -108,3 +108,30 @@ if (moreBtn && moreItem) {
   }
 }
 
+
+// ── Gallery: show the first 30, then "Show more" ──
+(function () {
+  var grid = document.querySelector('.gallery-grid--mosaic');
+  if (!grid) return;
+  var STEP = 30;
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.gallery-item'));
+  if (items.length <= STEP) return;
+  var shown = STEP;
+  items.forEach(function (it, i) { if (i >= shown) it.classList.add('gi-more'); });
+  var wrap = document.createElement('div');
+  wrap.className = 'gallery-more-wrap';
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'btn btn-outline';
+  function label() { btn.textContent = 'Show more (' + (items.length - shown) + ' more)'; }
+  label();
+  btn.addEventListener('click', function () {
+    var first = items[shown];
+    shown += STEP;
+    items.forEach(function (it, i) { if (i < shown) it.classList.remove('gi-more'); });
+    if (shown >= items.length) wrap.remove(); else label();
+    if (first) { var img = first.querySelector('img'); (img || first).setAttribute('tabindex', '-1'); first.focus && first.focus({ preventScroll: true }); }
+  });
+  wrap.appendChild(btn);
+  grid.parentNode.insertBefore(wrap, grid.nextSibling);
+})();

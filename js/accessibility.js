@@ -31,7 +31,8 @@
     widget.className = 'a11y-widget';
     widget.innerHTML =
       '<button class="a11y-trigger" aria-label="Accessibility options" aria-expanded="false">' +
-        'Accessibility' +
+        '<svg class="a11y-icon" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4.2" r="2.2"/><path d="M4.5 7.6c-.5-.2-.7-.7-.5-1.2.2-.4.7-.6 1.1-.5 2.2.7 4.5 1.1 6.9 1.1s4.7-.4 6.9-1.1c.4-.1.9.1 1.1.5.2.5 0 1-.5 1.2-1.8.6-3.6 1-5.5 1.2v3.4l1.9 7.7c.1.5-.2 1-.7 1.1-.5.1-1-.2-1.1-.7L12.4 15h-.8l-1.7 5.3c-.1.5-.6.8-1.1.7-.5-.1-.8-.6-.7-1.1l1.9-7.7V8.8c-1.9-.2-3.7-.6-5.5-1.2z"/></svg>' +
+        '<span class="a11y-trigger-text">Accessibility</span>' +
       '</button>' +
       '<div class="a11y-panel" role="dialog" aria-label="Accessibility options" hidden>' +
         '<p class="a11y-panel-title">Accessibility</p>' +

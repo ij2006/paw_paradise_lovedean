@@ -776,3 +776,34 @@
 .app-text p { margin-bottom: 24px; }
 @media (max-width: 780px) { .app-section { padding: 52px 0; } }
 [data-theme="dark"] .app-section { background: #22472F; border-color: rgba(245,233,216,0.12); }
+
+/* ── Photo strip ("Take a look") ─────────────── */
+.photo-strip-section { background: var(--cream); padding-top: 0; }
+.photo-strip-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.photo-strip-head h2 { margin: 0; }
+.photo-strip-more { color: var(--forest); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.photo-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.photo-strip a { display: block; aspect-ratio: 1 / 1; border-radius: var(--radius-lg, 14px); overflow: hidden; background: var(--parchment); }
+.photo-strip img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo-strip a:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+[data-theme="dark"] .photo-strip-more { color: #E0A35C; }
+@media (max-width: 900px) { .photo-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .photo-strip { gap: 8px; } }
+
+/* ── Google reviews on the home page ─────────── */
+.home-reviews { background: var(--cream); padding-top: 0; }
+.home-reviews-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+.home-reviews-head h2 { margin: 0; }
+.home-reviews-score { margin: 0; color: var(--forest); font-size: 1rem; }
+.hr-stars { color: #C98A1E; letter-spacing: 2px; }
+.home-reviews-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.hr-card { margin: 0; background: #FFFDF8; border: 1px solid var(--border); border-radius: var(--radius-lg, 14px); padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 10px; }
+.hr-card blockquote { margin: 0; flex: 1; }
+.hr-card blockquote p { margin: 0; font-size: 0.98rem; line-height: 1.6; color: var(--text-dark, #2a2a2a); }
+.hr-card figcaption { font-size: 0.85rem; font-weight: 600; color: var(--forest); }
+.home-reviews-more { margin: 18px 0 0; }
+.home-reviews-more a { color: var(--forest); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+[data-theme="dark"] .hr-card { background: rgba(245,233,216,0.06); border-color: rgba(245,233,216,0.14); }
+[data-theme="dark"] .hr-card blockquote p { color: rgba(245,233,216,0.9); }
+[data-theme="dark"] .hr-card figcaption, [data-theme="dark"] .home-reviews-score, [data-theme="dark"] .home-reviews-more a { color: #E0A35C; }
+@media (max-width: 860px) { .home-reviews-grid { grid-template-columns: 1fr; } }
