@@ -59,7 +59,7 @@
       lbVideo.removeAttribute('src');
       lbVideo.load();
       const img   = item.querySelector('img');
-      lbImg.src   = img.src;
+      lbImg.src   = img.dataset.full ? resolveUrl(img.dataset.full) : img.src;
       lbImg.alt   = img.alt;
       lbImg.style.display   = '';
       lbVideo.style.display = 'none';
