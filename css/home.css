@@ -10,6 +10,40 @@
   overflow: hidden;
 }
 
+/* Photo of the field shelter behind the hero. A green shade on the left keeps the text easy to read;
+   the dogs sit on the right, so the logo disc is hidden here (the logo is already in the header). */
+.hero.hero--photo {
+  background:
+    linear-gradient(90deg, rgba(18,38,26,0.92) 0%, rgba(18,38,26,0.80) 38%, rgba(18,38,26,0.35) 62%, rgba(18,38,26,0.10) 100%),
+    url("../images/hero-shelter.jpg") center bottom / cover no-repeat,
+    var(--forest);
+}
+:root[data-theme="dark"] .hero.hero--photo {
+  background:
+    linear-gradient(90deg, rgba(12,16,12,0.94) 0%, rgba(12,16,12,0.84) 38%, rgba(12,16,12,0.45) 62%, rgba(12,16,12,0.22) 100%),
+    url("../images/hero-shelter.jpg") center bottom / cover no-repeat,
+    var(--bark);
+}
+[data-contrast="on"] .hero.hero--photo { background-image: none !important; }
+.hero--photo .hero-badge { visibility: hidden; }
+.hero--photo .hero-sub { color: rgba(245,233,216,0.88); }
+@media (max-width: 768px) {
+  /* Phones: the photo sits across the top, then fades into green with the text underneath */
+  .hero.hero--photo {
+    padding-top: calc(75vw + 28px);
+    background:
+      linear-gradient(180deg, rgba(28,61,40,0) 0, rgba(28,61,40,0) calc(75vw - 44px), var(--forest) calc(75vw - 2px)),
+      url("../images/hero-shelter-mobile.jpg") center top / 100% auto no-repeat,
+      var(--forest);
+  }
+  :root[data-theme="dark"] .hero.hero--photo {
+    background:
+      linear-gradient(180deg, rgba(0,0,0,0.15) 0, rgba(0,0,0,0.15) calc(75vw - 44px), var(--bark) calc(75vw - 2px)),
+      url("../images/hero-shelter-mobile.jpg") center top / 100% auto no-repeat,
+      var(--bark);
+  }
+}
+
 /* organic grain overlay */
 .hero::before {
   content: '';

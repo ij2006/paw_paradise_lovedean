@@ -108,22 +108,3 @@ if (moreBtn && moreItem) {
   }
 }
 
-// ── Opening date bar ──────────────────────────
-// From 16 Nov 2026 the bar says "Now open"; after 30 Nov it disappears.
-(function () {
-  var bar = document.getElementById('opening-bar');
-  if (!bar) return;
-  var now = new Date();
-  var openDay = new Date(2026, 10, 16);   // months are 0-based: 10 = November
-  var hideAfter = new Date(2026, 11, 1);  // 1 December 2026
-  if (now >= hideAfter) { bar.remove(); return; }
-  if (now >= openDay) {
-    var p = bar.querySelector('p');
-    var link = bar.querySelector('.ob-link');
-    p.innerHTML = '<span class="ob-label">Now open</span> <strong>Book your session</strong> ';
-    if (link) p.appendChild(link);
-  }
-  document.querySelectorAll('.opening-badge, .opening-note').forEach(function (el) {
-    if (now >= openDay) el.remove();
-  });
-})();
