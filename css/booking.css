@@ -696,3 +696,30 @@ a.session-option:hover .so-cta { color: var(--forest); text-decoration: underlin
 .req-park-grid .parking-card h2 { font-size: 1.35rem; margin-bottom: 8px; }
 .req-park-grid .parking-icon { display: none; }
 @media (max-width: 900px) { .req-park-grid { grid-template-columns: 1fr; } }
+
+/* Shorter booking page: tighter cards */
+.session-time-card { padding: 22px 20px !important; }
+.st-icon { font-size: 1.8rem !important; margin-bottom: 6px !important; }
+.session-times-section .horses-card { margin-top: 20px; }
+.bring-card { padding: 20px 18px; }
+.bring-icon { font-size: 1.7rem; margin-bottom: 6px; }
+.session-times-grid { margin-top: 20px; }
+.pricing-grid { margin-top: 24px; }
+
+/* What to bring: one short list under the after-dark card */
+.bring-list { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 28px; }
+.bring-list li { margin: 0; padding-left: 18px; position: relative; color: var(--text-mid); }
+.bring-list li::before { content: ''; position: absolute; left: 2px; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: var(--amber); }
+.bring-list strong { color: var(--forest); font-weight: 600; }
+@media (max-width: 700px) { .bring-list { grid-template-columns: 1fr; } }
+/* Gift line inside the block bookings box */
+.gift-line { margin-top: 10px !important; }
+/* Before you book */
+.before-book-section { background: var(--parchment); }
+.before-book-list { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; max-width: 820px; }
+.before-book-list li { margin: 0; padding-left: 18px; position: relative; color: var(--text-mid); }
+.before-book-list li::before { content: ''; position: absolute; left: 2px; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: var(--amber); }
+.before-book-list strong { color: var(--forest); font-weight: 600; }
+.before-book-list a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+.before-book-section .horses-card { margin-top: 22px; }
+[data-theme="dark"] .bring-list strong, [data-theme="dark"] .before-book-list strong, [data-theme="dark"] .before-book-list a { color: #E0A35C; }

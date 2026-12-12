@@ -1527,8 +1527,7 @@ main li a:not(.btn),
 .section-label::before { display: none !important; }
 
 /* Back-to-back sections with the same background: no double gap between them */
-.requirements-section + .parking-section,
-.reactive-section + .about-section { padding-top: 0; }
+.requirements-section + .parking-section { padding-top: 0; }
 
 /* Accessibility button: icon hidden on larger screens; on phones a small round button in the
    bottom-left corner (the back-to-top button is bottom-right) so it doesn't cover buttons and text */
