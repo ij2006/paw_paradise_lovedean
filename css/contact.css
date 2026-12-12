@@ -264,3 +264,9 @@ a.emergency-number:hover { text-decoration: underline; }
 [data-theme="dark"][data-contrast="on"] a.emergency-number { color: #FF8A80 !important; }
 
 .contact-simple .social-follow-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+
+/* Plain social buttons (no brand colours) */
+.contact-simple .btn-social { background: var(--forest); color: var(--cream); }
+.contact-simple .btn-social:hover { background: var(--moss); color: var(--cream); }
+[data-theme="dark"] .contact-simple .btn-social { background: var(--moss); color: #fff; }
+[data-theme="dark"] .contact-simple .btn-social:hover { background: var(--sage); }

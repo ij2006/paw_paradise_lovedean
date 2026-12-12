@@ -723,3 +723,7 @@ a.session-option:hover .so-cta { color: var(--forest); text-decoration: underlin
 .before-book-list a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
 .before-book-section .horses-card { margin-top: 22px; }
 [data-theme="dark"] .bring-list strong, [data-theme="dark"] .before-book-list strong, [data-theme="dark"] .before-book-list a { color: #E0A35C; }
+
+/* What to bring: one simple list */
+.bring-list.bring-list--single { grid-template-columns: 1fr; gap: 10px; max-width: 760px; margin-top: 8px; }
+.bring-note { margin: 14px 0 0; font-size: 0.92rem; color: var(--text-light); }
