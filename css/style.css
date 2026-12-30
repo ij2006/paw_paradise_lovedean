@@ -1542,3 +1542,18 @@ main li a:not(.btn),
 /* Gallery: "Show more" */
 .gallery-item.gi-more { display: none !important; }
 .gallery-more-wrap { text-align: center; margin-top: 28px; }
+
+/* ── Offer price cards (home + booking) ── */
+.offer-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 22px auto 18px; max-width: 620px; text-align: left; }
+.offer-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; }
+.offer-time { font-family: var(--font-heading); font-size: 1.5rem; color: var(--forest); margin: 0 0 8px; }
+.offer-row { display: flex; justify-content: space-between; align-items: baseline; margin: 6px 0; font-size: 1.05rem; color: var(--text-dark); }
+.offer-row s { color: var(--text-light); font-size: 0.95em; margin-right: 6px; }
+.offer-row strong { font-size: 1.25em; color: var(--forest); }
+.offer-note { color: var(--text-mid); font-size: 0.95rem; margin: 0 0 20px; }
+@media (max-width: 560px) { .offer-cards { grid-template-columns: 1fr; } }
+[data-theme="dark"] .offer-card { background: rgba(245,233,216,0.06); border-color: rgba(245,233,216,0.14); }
+[data-theme="dark"] .offer-time, [data-theme="dark"] .offer-row strong { color: #F5E9D8; }
+[data-theme="dark"] .offer-row { color: rgba(245,233,216,0.85); }
+[data-theme="dark"] .offer-row s { color: rgba(245,233,216,0.55); }
+[data-theme="dark"] .offer-note { color: rgba(245,233,216,0.8); }

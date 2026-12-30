@@ -728,5 +728,7 @@ a.session-option:hover .so-cta { color: var(--forest); text-decoration: underlin
 .bring-list.bring-list--single { grid-template-columns: 1fr; gap: 10px; max-width: 760px; margin-top: 8px; }
 .bring-note { margin: 14px 0 0; font-size: 0.92rem; color: var(--text-light); }
 
-.offer-banner { margin-bottom: 28px; background: #2A4A35; }
-.offer-banner p + p { margin-top: 8px; }
+.offer-panel { background: var(--amber-pale); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px 32px; margin-bottom: 32px; text-align: center; }
+.offer-panel h3 { color: var(--forest); margin-bottom: 4px; }
+[data-theme="dark"] .offer-panel { background: #2A2116; border-color: rgba(245,233,216,0.14); }
+[data-theme="dark"] .offer-panel h3 { color: #F5E9D8; }

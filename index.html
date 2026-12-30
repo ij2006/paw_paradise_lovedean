@@ -10,8 +10,8 @@
   <link rel="apple-touch-icon" href="images/pp-touch-180.png" />
   <link rel="manifest" href="site.webmanifest" />
   <meta name="theme-color" content="#1C3D28" />
-  <link rel="stylesheet" href="css/style.css?v=26" />
-  <link rel="stylesheet" href="css/home.css?v=22" />
+  <link rel="stylesheet" href="css/style.css?v=27" />
+  <link rel="stylesheet" href="css/home.css?v=23" />
   <link rel="stylesheet" href="css/gallery.css?v=23" />
   <link rel="stylesheet" href="css/information.css?v=5" />
 <script>(function(){var t=localStorage.getItem('pp-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
@@ -72,6 +72,7 @@
           <div class="hero-btns">
             <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-primary">Book now</a>
           </div>
+          <a class="hero-offer" href="#offer">January &amp; February: evening sessions from £6 &rarr;</a>
         </div>
         <div class="hero-badge">
           <div class="hero-badge-disc">
@@ -86,12 +87,23 @@
     </section>
 
     <!-- JAN-FEB OFFER -->
-    <section class="offer-section" aria-labelledby="offer-heading">
+    <section class="offer-section" id="offer" aria-labelledby="offer-heading">
       <div class="container offer-inner">
-        <span class="section-label">January &amp; February offer</span>
+        <span class="section-label">January &amp; February only</span>
         <h2 id="offer-heading">Discounted evening sessions</h2>
-        <p><strong>7pm:</strong> £9 for 1-4 dogs, £11.25 for 5-8 dogs<br><strong>8pm:</strong> £6 for 1-4 dogs, £7.50 for 5-8 dogs</p>
-        <p class="offer-note">The full 50 minutes, field all to yourself. Bring a head torch, as there's no lighting.</p>
+        <div class="offer-cards">
+          <div class="offer-card">
+            <p class="offer-time">7pm sessions</p>
+            <p class="offer-row"><span>1-4 dogs</span><span><s>£12</s> <strong>£9</strong></span></p>
+            <p class="offer-row"><span>5-8 dogs</span><span><s>£15</s> <strong>£11.25</strong></span></p>
+          </div>
+          <div class="offer-card">
+            <p class="offer-time">8pm sessions</p>
+            <p class="offer-row"><span>1-4 dogs</span><span><s>£12</s> <strong>£6</strong></span></p>
+            <p class="offer-row"><span>5-8 dogs</span><span><s>£15</s> <strong>£7.50</strong></span></p>
+          </div>
+        </div>
+        <p class="offer-note">Still the full 50 minutes with the field to yourself. There's no lighting, so bring a head torch.</p>
         <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-primary">Book an evening session</a>
       </div>
     </section>

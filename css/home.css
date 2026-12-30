@@ -849,11 +849,9 @@ html[data-theme="dark"] body .about-section .about-text h2 { color: #F5E9D8 !imp
 }
 
 /* ── Jan-Feb offer ─────────────────────── */
-.offer-section { background: var(--amber-pale); padding: 48px 0; text-align: center; border-bottom: 1px solid var(--border); }
-.offer-inner { max-width: 720px; }
-.offer-section h2 { margin-bottom: 10px; }
-.offer-section p { margin-bottom: 8px; }
-.offer-note { color: var(--text-mid); font-size: 0.95rem; margin-bottom: 20px !important; }
+.offer-section { background: var(--amber-pale); padding: 56px 0; text-align: center; border-bottom: 1px solid var(--border); }
+.offer-inner { max-width: 760px; }
+.hero-offer { display: inline-block; margin-top: 18px; color: #F5E9D8; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.hero-offer:hover { color: var(--amber-warm); }
 [data-theme="dark"] .offer-section { background: #2A2116; border-color: rgba(245,233,216,0.12); }
 [data-theme="dark"] .offer-section h2 { color: #F5E9D8; }
-[data-theme="dark"] .offer-section p { color: rgba(245,233,216,0.85); }
