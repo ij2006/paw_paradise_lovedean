@@ -49,7 +49,7 @@
       const near  = `${sx * 0.4}px ${sy * 0.4}px ${8  + dist * 6}px  rgba(28,61,40,0.12)`;
       const mid   = `${sx * 0.7}px ${sy * 0.7}px ${20 + dist * 14}px rgba(28,61,40,0.10)`;
       const far   = `${sx       }px ${sy       }px ${44 + dist * 20}px rgba(28,61,40,0.08)`;
-      const amber = `${sx * 0.3}px ${sy * 0.3}px ${16 + dist * 8}px  rgba(184,115,51,0.12)`;
+      const amber = `${sx * 0.3}px ${sy * 0.3}px ${16 + dist * 8}px  rgba(52,116,172,0.12)`;
 
       card.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) scale(${SCALE})`;
       card.style.boxShadow = `${near}, ${mid}, ${far}, ${amber}`;

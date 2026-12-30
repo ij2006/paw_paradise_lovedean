@@ -89,7 +89,7 @@ a.cm-value:hover {
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse 80% 80% at 100% 0%, rgba(184,115,51,0.12), transparent 60%);
+  background: radial-gradient(ellipse 80% 80% at 100% 0%, rgba(52,116,172,0.12), transparent 60%);
 }
 
 .contact-booking-nudge p {
