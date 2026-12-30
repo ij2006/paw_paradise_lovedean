@@ -26,13 +26,13 @@
   right: -30px; top: -30px;
   width: 160px; height: 160px;
   border-radius: 50%;
-  background: rgba(52,116,172,0.12);
+  background: rgba(62,95,122,0.12);
 }
 
 .slb-icon {
   font-size: 2.8rem;
   flex-shrink: 0;
-  filter: drop-shadow(0 2px 8px rgba(52,116,172,0.3));
+  filter: drop-shadow(0 2px 8px rgba(62,95,122,0.3));
 }
 
 .session-length-banner h2 {
@@ -74,7 +74,7 @@
 
 .pricing-card--extended {
   border-color: var(--amber);
-  box-shadow: 0 4px 24px rgba(52,116,172,0.14);
+  box-shadow: 0 4px 24px rgba(62,95,122,0.14);
 }
 
 .pricing-header {
@@ -722,13 +722,13 @@ a.session-option:hover .so-cta { color: var(--forest); text-decoration: underlin
 .before-book-list strong { color: var(--forest); font-weight: 600; }
 .before-book-list a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
 .before-book-section .horses-card { margin-top: 22px; }
-[data-theme="dark"] .bring-list strong, [data-theme="dark"] .before-book-list strong, [data-theme="dark"] .before-book-list a { color: #8EC1EA; }
+[data-theme="dark"] .bring-list strong, [data-theme="dark"] .before-book-list strong, [data-theme="dark"] .before-book-list a { color: #A9C3D6; }
 
 /* What to bring: one simple list */
 .bring-list.bring-list--single { grid-template-columns: 1fr; gap: 10px; max-width: 760px; margin-top: 8px; }
 .bring-note { margin: 14px 0 0; font-size: 0.92rem; color: var(--text-light); }
 
-.offer-panel { background: #EAF3FA; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px 32px; margin-bottom: 32px; text-align: center; }
+.offer-panel { background: #EDF1F4; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px 32px; margin-bottom: 32px; text-align: center; }
 .offer-panel h3 { color: var(--forest); margin-bottom: 4px; }
-[data-theme="dark"] .offer-panel { background: #172836; border-color: rgba(245,233,216,0.14); }
+[data-theme="dark"] .offer-panel { background: #1E2A33; border-color: rgba(245,233,216,0.14); }
 [data-theme="dark"] .offer-panel h3 { color: #F5E9D8; }

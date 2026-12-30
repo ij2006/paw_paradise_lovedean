@@ -95,7 +95,7 @@
       font-weight:600; letter-spacing:.05em; text-transform:uppercase;
       transition:background .2s;
     }
-    #pp-close-btn:hover { background:#2E6A9E; }
+    #pp-close-btn:hover { background:#3E5F7A; }
     @media(max-width:480px) {
       #pp-box { border-radius:16px 16px 0 0; max-height:90vh; }
       #pp-modal { align-items:flex-end; padding:0; }

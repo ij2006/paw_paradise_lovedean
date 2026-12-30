@@ -11,7 +11,7 @@
   <link rel="manifest" href="site.webmanifest" />
   <meta name="theme-color" content="#1C3D28" />
   <link rel="stylesheet" href="css/style.css?v=28" />
-  <link rel="stylesheet" href="css/home.css?v=24" />
+  <link rel="stylesheet" href="css/home.css?v=30" />
   <link rel="stylesheet" href="css/gallery.css?v=24" />
   <link rel="stylesheet" href="css/information.css?v=6" />
 <script>(function(){var t=localStorage.getItem('pp-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
@@ -86,77 +86,81 @@
       </a>
     </section>
 
-    <!-- JAN-FEB OFFER -->
-    <section class="offer-section" id="offer" aria-labelledby="offer-heading">
-      <div class="container offer-inner">
-        <span class="section-label">January &amp; February only</span>
-        <h2 id="offer-heading">Discounted evening sessions</h2>
-        <div class="offer-cards">
-          <div class="offer-card">
-            <p class="offer-time">7pm sessions</p>
-            <p class="offer-row"><span>1-4 dogs</span><span><s>£12</s> <strong>£9</strong></span></p>
-            <p class="offer-row"><span>5-8 dogs</span><span><s>£15</s> <strong>£11.25</strong></span></p>
-          </div>
-          <div class="offer-card">
-            <p class="offer-time">8pm sessions</p>
-            <p class="offer-row"><span>1-4 dogs</span><span><s>£12</s> <strong>£6</strong></span></p>
-            <p class="offer-row"><span>5-8 dogs</span><span><s>£15</s> <strong>£7.50</strong></span></p>
-          </div>
-        </div>
-        <p class="offer-note">Still the full 50 minutes with the field to yourself. There's no lighting, so bring a head torch.</p>
-        <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-primary">Book an evening session</a>
-      </div>
-    </section>
-
-    <!-- WHY PAW PARADISE -->
-    <section class="why-section" id="why-section">
-      <div class="container">
-        <div class="why-intro">
+    <!-- INTRO -->
+    <section class="h-intro" id="why-section">
+      <div class="container h-intro-grid">
+        <div class="h-intro-text">
+          <span class="section-label">Why Paw Paradise</span>
           <h2>A secure, private dog field in Lovedean</h2>
+          <ul class="h-facts">
+            <li><strong>Exclusive use</strong><span>Every 50-minute session is exclusive use: the whole field is yours, with no other dogs.</span></li>
+            <li><strong>Fully enclosed</strong><span>6-foot deer fencing all the way round and a double-gated entrance.</span></li>
+            <li><strong>More than a flat field</strong><span>Trees, wildflowers, a sandpit and rustic obstacles to explore.</span></li>
+            <li><strong>Shelter and facilities</strong><span>A shelter with seating, fresh water and a dog waste bin. Please take other litter home.</span></li>
+            <li><strong>Long opening hours</strong><span>Open every day, all year round. Apr – Oct: 7am – 9pm, Sundays and bank holidays 8am – 9pm. Nov – Mar: 8am – 9pm every day.</span></li>
+            <li><strong>Parking by the field</strong><span>Off-road, inside the gate, for up to 2 cars per booking.</span></li>
+          </ul>
         </div>
-        <div class="why-grid">
-          <div class="why-card clickable-card" onclick="window.location.href='pages/booking.html'">
-            <h3>Exclusive use</h3>
-            <p>Every 50-minute session is exclusive use: the whole field is yours, with no other dogs.</p>
-          </div>
-          <div class="why-card clickable-card" onclick="window.location.href='pages/information.html'">
-            <h3>Fully enclosed</h3>
-            <p>6-foot deer fencing all the way round and a double-gated entrance.</p>
-          </div>
-          <div class="why-card clickable-card" onclick="window.location.href='pages/gallery.html'">
-            <h3>More than a flat field</h3>
-            <p>Trees, wildflowers, a sandpit and rustic obstacles to explore.</p>
-          </div>
-          <div class="why-card clickable-card" onclick="window.location.href='pages/gallery.html'">
-            <h3>Shelter and facilities</h3>
-            <p>A shelter with seating, fresh water and a dog waste bin. Please take other litter home.</p>
-          </div>
-          <div class="why-card clickable-card" onclick="window.location.href='pages/booking.html'">
-            <h3>Long opening hours</h3>
-            <p>Open every day, all year round.<br><strong>Apr – Oct:</strong> 7am – 9pm, Sundays and bank holidays 8am – 9pm.<br><strong>Nov – Mar:</strong> 8am – 9pm every day.</p>
-          </div>
-          <div class="why-card clickable-card" onclick="window.location.href='pages/information.html'">
-            <h3>Parking by the field</h3>
-            <p>Off-road, inside the gate, for up to 2 cars per booking.</p>
-          </div>
+        <figure class="h-intro-photo">
+          <img src="images/gallery/pro/pro-4045.jpg" alt="Golden retriever trotting down the grassy mound towards the camera" loading="lazy" decoding="async" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- JAN-FEB OFFER -->
+    <section class="h-offer" id="offer" aria-labelledby="offer-heading">
+      <div class="container h-offer-inner">
+        <div class="h-offer-text">
+          <span class="section-label">January &amp; February only</span>
+          <h2 id="offer-heading">Discounted evening sessions</h2>
+          <p>Still the full 50 minutes with the field to yourself. There's no lighting, so bring a head torch.</p>
+          <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-primary">Book an evening session</a>
+        </div>
+        <div class="h-offer-prices">
+          <div class="h-price"><span class="h-price-time">7pm</span><span class="h-price-row">1-4 dogs <s>£12</s> <b>£9</b></span><span class="h-price-row">5-8 dogs <s>£15</s> <b>£11.25</b></span></div>
+          <div class="h-price"><span class="h-price-time">8pm</span><span class="h-price-row">1-4 dogs <s>£12</s> <b>£6</b></span><span class="h-price-row">5-8 dogs <s>£15</s> <b>£7.50</b></span></div>
         </div>
       </div>
     </section>
 
-    <!-- PHOTO STRIP -->
-    <section class="photo-strip-section" aria-labelledby="photo-strip-heading">
+    <!-- PHOTOS -->
+    <section class="h-photos" aria-labelledby="photos-heading">
       <div class="container">
-        <div class="photo-strip-head">
-          <h2 id="photo-strip-heading">Take a look</h2>
-          <a href="pages/gallery.html" class="photo-strip-more">See the gallery&nbsp;→</a>
+        <div class="h-head">
+          <h2 id="photos-heading">Take a look</h2>
+          <a href="pages/gallery.html" class="h-more">See the gallery&nbsp;→</a>
         </div>
-        <div class="photo-strip">
-          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-3679.jpg" alt="Irish setter and golden retriever sitting together in the field shelter" loading="lazy" decoding="async" /></a>
-          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-4045.jpg" alt="Golden retriever trotting down the grassy mound towards the camera" loading="lazy" decoding="async" /></a>
-          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-3754.jpg" alt="Irish setter and golden retriever playing together" loading="lazy" decoding="async" /></a>
-          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-3928.jpg" alt="Irish setter exploring the tree stump ring" loading="lazy" decoding="async" /></a>
-          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-3816.jpg" alt="Golden retriever jumping over a fallen tree trunk" loading="lazy" decoding="async" /></a>
-          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-3967.jpg" alt="Golden retriever trotting out of the weave poles" loading="lazy" decoding="async" /></a>
+        <div class="h-mosaic">
+          <a class="h-m-big" href="pages/gallery.html"><img src="images/gallery/pro/pro-3667.jpg" alt="Golden retriever and Irish setter exploring the field together" loading="lazy" decoding="async" /></a>
+          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-3798.jpg" alt="Golden retriever jumping over a log" loading="lazy" decoding="async" /></a>
+          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-3726.jpg" alt="Irish setter in the sandpit" loading="lazy" decoding="async" /></a>
+          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-3681.jpg" alt="Two dogs in the field shelter" loading="lazy" decoding="async" /></a>
+          <a href="pages/gallery.html"><img src="images/gallery/pro/thumbs/pro-4075.jpg" alt="Golden retriever running on the grass mound" loading="lazy" decoding="async" /></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO IT'S FOR -->
+    <section class="h-who">
+      <div class="container h-who-grid">
+        <div>
+          <h2>Somewhere every dog can relax off-lead</h2>
+          <p>For dogs who find busy parks too much, and dogs who just need space to run.</p>
+          <ul class="h-ticks">
+            <li>Reactive, nervous or rescue dogs</li>
+            <li>Dogs with selective recall</li>
+            <li>High-energy dogs who need to sprint</li>
+            <li>Recall and training without distractions</li>
+            <li>Friends and families wanting private time</li>
+          </ul>
+          <p class="h-who-tag">If you've ever cut a walk short because a loose dog appeared from nowhere, this is for you.</p>
+        </div>
+        <div class="h-breeds">
+          <h3>Every dog deserves a paradise</h3>
+          <p>All breeds and sizes are welcome, including XL Bullies and dogs under the Dangerous Dogs Act, handled in line with current law.</p>
+          <div class="h-tags"><span>XL Bullies</span><span>BSL breeds</span><span>Puppies</span><span>Senior dogs</span><span>Small breeds</span><span>Giant breeds</span><span>Working dogs</span><span>Crossbreeds</span></div>
+          <p class="h-breeds-q">Questions about your dog? <a href="pages/contact.html">Get in touch</a> before booking.</p>
+          <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-light">Book a session</a>
         </div>
       </div>
     </section>
@@ -186,74 +190,6 @@
           </figure>
         </div>
         <p class="home-reviews-more"><a href="https://www.google.com/search?q=Paw+Paradise+Lovedean+Ltd+reviews" target="_blank" rel="noopener">Read all our Google reviews&nbsp;→</a></p>
-      </div>
-    </section>
-
-    <!-- APP -->
-    <section class="app-section" aria-labelledby="app-heading">
-      <div class="container app-inner">
-        <div class="app-text">
-          <span class="section-label">Get the app</span>
-          <h2 id="app-heading">Paw Paradise on your phone</h2>
-          <p>Book and manage your sessions from your home screen.</p>
-          <a href="https://app.pawparadiselovedean.co.uk/" class="btn btn-primary" target="_blank" rel="noopener">Install here</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHO IT'S FOR -->
-    <section class="reactive-section">
-      <div class="container">
-        <div class="reactive-text">
-          <h2>Somewhere every dog can relax off-lead</h2>
-          <p>For dogs who find busy parks too much, and dogs who just need space to run.</p>
-          <ul class="icon-list">
-            <li>Reactive, nervous or rescue dogs</li>
-            <li>Dogs with selective recall</li>
-            <li>High-energy dogs who need to sprint</li>
-            <li>Recall and training without distractions</li>
-            <li>Friends and families wanting private time</li>
-          </ul>
-          <p class="reactive-tagline">If you've ever cut a walk short because a loose dog appeared from nowhere, this is for you.</p>
-          <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-gold">Book a session</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT US -->
-    <section class="about-section">
-      <div class="container">
-        <div class="about-inner">
-          <div class="about-text">
-            <h2>Built by dog owners, for dog owners</h2>
-            <p>We're a family business living right next to the field, with dogs and horses of our own. We built the place we'd want to bring our own dogs, and we keep improving it.</p>
-                      </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ALL BREEDS WELCOME -->
-    <section class="breeds-section">
-      <div class="container">
-        <div class="breeds-inner">
-          <div class="breeds-text">
-            <h2>Every dog deserves a paradise</h2>
-            <p>All breeds and sizes are welcome, including XL Bullies and dogs under the Dangerous Dogs Act, handled in line with current law.</p>
-            <p>Questions about your dog? <a href="pages/contact.html">Get in touch</a> before booking.</p>
-          </div>
-          <div class="breeds-icons">
-            <div class="breed-tag">XL Bullies</div>
-            <div class="breed-tag">BSL breeds</div>
-            <div class="breed-tag">Puppies</div>
-            <div class="breed-tag">Senior dogs</div>
-            <div class="breed-tag">Small breeds</div>
-            <div class="breed-tag">Giant breeds</div>
-            <div class="breed-tag">Working dogs</div>
-            <div class="breed-tag">Crossbreeds</div>
-          </div>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -354,28 +290,9 @@
       </div>
     </section>
 
-    <!-- SOCIAL FOLLOW -->
-    <section class="social-section">
-      <div class="container">
-        <h2>Follow us for field updates & happy dogs</h2>
-        <p>Field updates, dog photos and behind the scenes.</p>
-        <div class="social-follow-btns">
-          <a href="https://www.instagram.com/pawparadiselovedean/" class="btn btn-social btn-instagram" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.334 3.608 1.308.974.974 1.246 2.242 1.308 3.608.058 1.265.069 1.645.069 4.851s-.012 3.584-.07 4.85c-.062 1.366-.334 2.633-1.308 3.608-.974.974-2.242 1.246-3.608 1.308-1.265.058-1.645.069-4.85.069s-3.584-.012-4.85-.07c-1.366-.062-2.633-.334-3.608-1.308-.974-.974-1.246-2.242-1.308-3.608C2.175 15.584 2.163 15.204 2.163 12s.012-3.584.07-4.85c.062-1.366.334-2.633 1.308-3.608.974-.974 2.242-1.246 3.608-1.308C8.416 2.175 8.796 2.163 12 2.163zm0-2.163C8.741 0 8.332.014 7.052.072 5.197.157 3.355.673 2.014 2.014.673 3.355.157 5.197.072 7.052.014 8.332 0 8.741 0 12c0 3.259.014 3.668.072 4.948.085 1.855.601 3.697 1.942 5.038 1.341 1.341 3.183 1.857 5.038 1.942C8.332 23.986 8.741 24 12 24s3.668-.014 4.948-.072c1.855-.085 3.697-.601 5.038-1.942 1.341-1.341 1.857-3.183 1.942-5.038C23.986 15.668 24 15.259 24 12s-.014-3.668-.072-4.948c-.085-1.855-.601-3.697-1.942-5.038C20.645.673 18.803.157 16.948.072 15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
-          </a>
-          <a href="https://www.facebook.com/profile.php?id=61590981381275" class="btn btn-social btn-facebook" target="_blank" rel="noopener" aria-label="Facebook">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.791-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
-          </a>
-          <a href="https://www.tiktok.com/@pawparadiselovedeanltd" class="btn btn-social btn-tiktok" target="_blank" rel="noopener" aria-label="TikTok">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <!-- LOCATION -->
     <section class="location-section">
-      <div class="container">
+      <div class="container h-loc-grid">
         <div class="location-content">
           <h2>Lovedean, Hampshire</h2>
           <p class="w3w-intro">We're on Tagdell Lane, just off Lovedean Lane. Find our exact entrance with what3words:</p>
@@ -384,6 +301,12 @@
           <p>Close to Horndean, Clanfield, Cowplain, Waterlooville, Petersfield and Portsmouth. Full directions come with your booking.</p>
           <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-primary">Book your session today</a>
         </div>
+        <aside class="h-app">
+          <span class="section-label">Get the app</span>
+          <h3>Paw Paradise on your phone</h3>
+          <p>Book and manage your sessions from your home screen.</p>
+          <a href="https://app.pawparadiselovedean.co.uk/" class="btn btn-outline" target="_blank" rel="noopener">Install here</a>
+        </aside>
       </div>
     </section>
 

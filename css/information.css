@@ -96,7 +96,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse 80% 80% at 50% 0%, rgba(52,116,172,0.1), transparent 70%);
+  background: radial-gradient(ellipse 80% 80% at 50% 0%, rgba(62,95,122,0.1), transparent 70%);
 }
 
 .faq-cta p {

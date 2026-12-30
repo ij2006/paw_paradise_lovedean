@@ -126,14 +126,14 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse 70% 70% at 50% 100%, rgba(52,116,172,0.1), transparent 70%);
+  background: radial-gradient(ellipse 70% 70% at 50% 100%, rgba(62,95,122,0.1), transparent 70%);
 }
 
 .gcs-icon {
   font-size: 3.2rem;
   margin-bottom: 20px;
   display: block;
-  filter: drop-shadow(0 4px 12px rgba(52,116,172,0.3));
+  filter: drop-shadow(0 4px 12px rgba(62,95,122,0.3));
   position: relative;
   z-index: 1;
 }
@@ -322,7 +322,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse 60% 100% at 50% 0%, rgba(52,116,172,0.07), transparent 60%);
+  background: radial-gradient(ellipse 60% 100% at 50% 0%, rgba(62,95,122,0.07), transparent 60%);
   pointer-events: none;
 }
 

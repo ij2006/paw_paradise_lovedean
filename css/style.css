@@ -11,8 +11,8 @@
   --moss:         #3A6645;
   --sage:         #7B9B7F;
   --sage-pale:    #EBF0E8;
-  --amber:        #2E6A9E;
-  --amber-warm:   #5B9BD5;
+  --amber:        #3E5F7A;
+  --amber-warm:   #6F8FA8;
   --amber-pale:   #F5E9D8;
   --cream:        #F7F2E9;
   --parchment:    #EDE5D4;
@@ -40,8 +40,8 @@
   --radius:       8px;
   --radius-lg:    16px;
   --shadow:       0 1px 3px rgba(28,61,40,0.05), 0 4px 14px rgba(28,61,40,0.07), 0 10px 28px rgba(28,61,40,0.05);
-  --shadow-lg:    0 2px 6px rgba(28,61,40,0.07), 0 8px 24px rgba(28,61,40,0.11), 0 24px 56px rgba(28,61,40,0.09), 0 4px 18px rgba(52,116,172,0.07);
-  --shadow-warm:  0 2px 8px rgba(52,116,172,0.10), 0 8px 28px rgba(52,116,172,0.14), 0 24px 52px rgba(52,116,172,0.09);
+  --shadow-lg:    0 2px 6px rgba(28,61,40,0.07), 0 8px 24px rgba(28,61,40,0.11), 0 24px 56px rgba(28,61,40,0.09), 0 4px 18px rgba(62,95,122,0.07);
+  --shadow-warm:  0 2px 8px rgba(62,95,122,0.10), 0 8px 28px rgba(62,95,122,0.14), 0 24px 52px rgba(62,95,122,0.09);
 
   --max-width:    1100px;
   --section-gap:  44px;
@@ -53,8 +53,8 @@
   --moss:        #7AAF8A;
   --sage:        #5A8A6A;
   --sage-pale:   #1A3526;   /* dark green for sage-pale usages */
-  --amber:       #8EC1EA;
-  --amber-warm:  #5B9BD5;
+  --amber:       #A9C3D6;
+  --amber-warm:  #6F8FA8;
   --amber-pale:  #181E10;   /* very dark olive for amber-tinted sections */
   --cream:       #1A3526;   /* main bg - dark forest green */
   --parchment:   #21402F;   /* secondary sections - visibly lighter */
@@ -515,7 +515,7 @@ section { padding: var(--section-gap) 0; }
 .btn-primary:hover {
   background: var(--amber);
   border-color: var(--amber);
-  box-shadow: 0 4px 16px rgba(52,116,172,0.35);
+  box-shadow: 0 4px 16px rgba(62,95,122,0.35);
   transform: translateY(-1px);
   text-decoration: none;
 }
@@ -541,7 +541,7 @@ section { padding: var(--section-gap) 0; }
 .btn-gold:hover {
   background: var(--amber-warm);
   border-color: var(--amber-warm);
-  box-shadow: 0 4px 16px rgba(52,116,172,0.4);
+  box-shadow: 0 4px 16px rgba(62,95,122,0.4);
   transform: translateY(-1px);
   text-decoration: none;
 }
@@ -1467,11 +1467,11 @@ button:focus-visible {
    don't rely on colour alone. Kept close to the original look.
    ═════════════════════════════════════════════════════════════ */
 :root:not([data-theme="dark"]):not([data-contrast="on"]) { --text-light: #75614F; }
-:root:not([data-contrast="on"]) .section-label { color: #255A8C; }
-:root:not([data-contrast="on"]) .section-label::before { background: #255A8C; }
-[data-theme="dark"]:not([data-contrast="on"]) { --text-light: #9AB5A0; --amber: #8EC1EA; --amber-warm: #A9D0F0; }
-[data-theme="dark"]:not([data-contrast="on"]) .section-label { color: #8EC1EA; }
-[data-theme="dark"]:not([data-contrast="on"]) .section-label::before { background: #8EC1EA; }
+:root:not([data-contrast="on"]) .section-label { color: #3A5871; }
+:root:not([data-contrast="on"]) .section-label::before { background: #3A5871; }
+[data-theme="dark"]:not([data-contrast="on"]) { --text-light: #9AB5A0; --amber: #A9C3D6; --amber-warm: #C3D6E3; }
+[data-theme="dark"]:not([data-contrast="on"]) .section-label { color: #A9C3D6; }
+[data-theme="dark"]:not([data-contrast="on"]) .section-label::before { background: #A9C3D6; }
 /* Labels that sit on dark green sections keep their light colour */
 :root:not([data-contrast="on"]) .page-hero .section-label,
 :root:not([data-contrast="on"]) .hero-content .section-label,
@@ -1491,10 +1491,10 @@ main li a:not(.btn),
 .faq-cta a,
 .footer-copy a,
 .w3w { text-decoration: underline; text-underline-offset: 3px; }
-:root:not([data-theme="dark"]):not([data-contrast="on"]) .btn-gold { background: #255A8C; border-color: #255A8C; }
-:root:not([data-theme="dark"]):not([data-contrast="on"]) .btn-gold:hover { background: #1D4B76; border-color: #1D4B76; }
-:root:not([data-theme="dark"]):not([data-contrast="on"]) .team-role { color: #255A8C; }
-:root:not([data-theme="dark"]):not([data-contrast="on"]) .team-role::before { background: #255A8C; }
+:root:not([data-theme="dark"]):not([data-contrast="on"]) .btn-gold { background: #3A5871; border-color: #3A5871; }
+:root:not([data-theme="dark"]):not([data-contrast="on"]) .btn-gold:hover { background: #2E4A60; border-color: #2E4A60; }
+:root:not([data-theme="dark"]):not([data-contrast="on"]) .team-role { color: #3A5871; }
+:root:not([data-theme="dark"]):not([data-contrast="on"]) .team-role::before { background: #3A5871; }
 
 /* ── Phone/tablet fixes (Nov 2026) ── */
 @media (max-width: 1360px) {
@@ -1562,5 +1562,5 @@ main li a:not(.btn),
 /* Light text on the blue (light mode); dark text on the paler sky blue */
 .a11y-trigger:hover, .a11y-trigger[aria-expanded="true"], .back-to-top:hover { color: #FFFFFF; }
 [data-theme="dark"] .a11y-trigger:hover, [data-theme="dark"] .a11y-trigger[aria-expanded="true"], [data-theme="dark"] .back-to-top:hover { color: #111; }
-:root:not([data-theme="dark"]) .hero-btns .btn-primary { background: #8EC1EA; border-color: #8EC1EA; color: #10283D; }
-:root:not([data-theme="dark"]) .hero-btns .btn-primary:hover { background: #B3D6F2; border-color: #B3D6F2; }
+:root:not([data-theme="dark"]) .hero-btns .btn-primary { background: #A9C3D6; border-color: #A9C3D6; color: #10283D; }
+:root:not([data-theme="dark"]) .hero-btns .btn-primary:hover { background: #C3D6E3; border-color: #C3D6E3; }
