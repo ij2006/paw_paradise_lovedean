@@ -1569,7 +1569,7 @@ main li a:not(.btn),
 .pp-offer { display: flex; align-items: center; gap: 16px; background: #E3EFE5; border: 1px solid #C9DECD; border-radius: 20px; padding: 16px 20px; text-decoration: none; max-width: 480px; transition: transform .2s ease, box-shadow .2s ease; }
 .pp-offer:hover { transform: translateY(-1px); box-shadow: 0 8px 20px -14px rgba(28,61,40,0.5); }
 .pp-offer-body { display: flex; flex-direction: column; gap: 3px; flex: 1; text-align: left; }
-.pp-offer-dates { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #3C7A52; }
+.pp-offer-dates { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #336E48; }
 .pp-offer-title { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-weight: 700; font-size: 1.2rem; color: #1C3D28; line-height: 1.3; }
 .pp-offer-text { font-size: 0.86rem; color: #3E5A47; line-height: 1.5; }
 .pp-offer-arrow { font-size: 1.2rem; color: #3C7A52; flex-shrink: 0; }
