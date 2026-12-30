@@ -727,3 +727,6 @@ a.session-option:hover .so-cta { color: var(--forest); text-decoration: underlin
 /* What to bring: one simple list */
 .bring-list.bring-list--single { grid-template-columns: 1fr; gap: 10px; max-width: 760px; margin-top: 8px; }
 .bring-note { margin: 14px 0 0; font-size: 0.92rem; color: var(--text-light); }
+
+.offer-banner { margin-bottom: 28px; background: #2A4A35; }
+.offer-banner p + p { margin-top: 8px; }

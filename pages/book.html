@@ -19,8 +19,8 @@
     (function () {
       var BASE = 'https://app.acuityscheduling.com/schedule.php?owner=40722415';
       var DEST = {
-        standard: BASE + '&appointmentType=99841024',
-        large:    BASE + '&appointmentType=99841025',
+        standard: BASE,
+        large:    BASE,
         all:      BASE
       };
       var key  = (new URLSearchParams(location.search).get('session') || 'all');
