@@ -10,8 +10,8 @@
   <link rel="apple-touch-icon" href="images/pp-touch-180.png" />
   <link rel="manifest" href="site.webmanifest" />
   <meta name="theme-color" content="#1C3D28" />
-  <link rel="stylesheet" href="css/style.css?v=28" />
-  <link rel="stylesheet" href="css/home.css?v=30" />
+  <link rel="stylesheet" href="css/style.css?v=30" />
+  <link rel="stylesheet" href="css/home.css?v=31" />
   <link rel="stylesheet" href="css/gallery.css?v=24" />
   <link rel="stylesheet" href="css/information.css?v=6" />
 <script>(function(){var t=localStorage.getItem('pp-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
@@ -72,7 +72,15 @@
           <div class="hero-btns">
             <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-primary">Book now</a>
           </div>
-          <a class="hero-offer" href="#offer">January &amp; February: evening sessions from £6 &rarr;</a>
+          <a class="pp-offer" href="https://app.acuityscheduling.com/schedule.php?owner=40722415" data-until="2027-03-01">
+            <span class="pp-offer-body">
+              <span class="pp-offer-dates">1 January – 28 February</span>
+              <span class="pp-offer-title">Evening sessions, up to 50% off</span>
+              <span class="pp-offer-text">7pm 25% off · 8pm 50% off. Choose a Jan-Feb evening session when you book.</span>
+            </span>
+            <span class="pp-offer-arrow" aria-hidden="true">→</span>
+          </a>
+          <script>(function(){var o=document.currentScript.previousElementSibling;if(new Date()>=new Date(o.dataset.until+'T00:00:00'))o.remove();})();</script>
         </div>
         <div class="hero-badge">
           <div class="hero-badge-disc">
@@ -104,22 +112,6 @@
         <figure class="h-intro-photo">
           <img src="images/gallery/pro/pro-4045.jpg" alt="Golden retriever trotting down the grassy mound towards the camera" loading="lazy" decoding="async" />
         </figure>
-      </div>
-    </section>
-
-    <!-- JAN-FEB OFFER -->
-    <section class="h-offer" id="offer" aria-labelledby="offer-heading">
-      <div class="container h-offer-inner">
-        <div class="h-offer-text">
-          <span class="section-label">January &amp; February only</span>
-          <h2 id="offer-heading">Discounted evening sessions</h2>
-          <p>Still the full 50 minutes with the field to yourself. There's no lighting, so bring a head torch.</p>
-          <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-primary">Book an evening session</a>
-        </div>
-        <div class="h-offer-prices">
-          <div class="h-price"><span class="h-price-time">7pm</span><span class="h-price-row">1-4 dogs <s>£12</s> <b>£9</b></span><span class="h-price-row">5-8 dogs <s>£15</s> <b>£11.25</b></span></div>
-          <div class="h-price"><span class="h-price-time">8pm</span><span class="h-price-row">1-4 dogs <s>£12</s> <b>£6</b></span><span class="h-price-row">5-8 dogs <s>£15</s> <b>£7.50</b></span></div>
-        </div>
       </div>
     </section>
 

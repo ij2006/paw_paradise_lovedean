@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="../images/pp-touch-180.png" />
   <link rel="manifest" href="../site.webmanifest" />
   <meta name="theme-color" content="#1C3D28" />
-  <link rel="stylesheet" href="../css/style.css?v=28" />
+  <link rel="stylesheet" href="../css/style.css?v=30" />
   <link rel="stylesheet" href="../css/booking.css?v=24" />
 <script>(function(){var t=localStorage.getItem('pp-theme')||'light';document.documentElement.setAttribute('data-theme',t);})();</script>
   <meta property="og:type" content="website" />
@@ -103,23 +103,15 @@
       <div class="container">
         <h2>Dogs per booking & pricing</h2>
         <p>Every session is a full 50 minutes of exclusive use of the whole field, for decompression walks, training and relaxed exploration. Choose from two options:</p>
-        <div class="offer-panel">
-          <h3>January &amp; February only: discounted evening sessions</h3>
-        <div class="offer-cards">
-          <div class="offer-card">
-            <p class="offer-time">7pm sessions</p>
-            <p class="offer-row"><span>1-4 dogs</span><span><s>£12</s> <strong>£9</strong></span></p>
-            <p class="offer-row"><span>5-8 dogs</span><span><s>£15</s> <strong>£11.25</strong></span></p>
-          </div>
-          <div class="offer-card">
-            <p class="offer-time">8pm sessions</p>
-            <p class="offer-row"><span>1-4 dogs</span><span><s>£12</s> <strong>£6</strong></span></p>
-            <p class="offer-row"><span>5-8 dogs</span><span><s>£15</s> <strong>£7.50</strong></span></p>
-          </div>
-        </div>
-          <p class="offer-note">Still the full 50 minutes with the field to yourself. There's no lighting, so bring a head torch.</p>
-          <a href="https://app.acuityscheduling.com/schedule.php?owner=40722415" class="btn btn-primary">Book an evening session</a>
-        </div>
+        <a class="pp-offer" href="https://app.acuityscheduling.com/schedule.php?owner=40722415" data-until="2027-03-01">
+          <span class="pp-offer-body">
+            <span class="pp-offer-dates">1 January – 28 February</span>
+            <span class="pp-offer-title">Evening sessions, up to 50% off</span>
+            <span class="pp-offer-text">7pm 25% off · 8pm 50% off. Choose a Jan-Feb evening session when you book.</span>
+          </span>
+          <span class="pp-offer-arrow" aria-hidden="true">→</span>
+        </a>
+        <script>(function(){var o=document.currentScript.previousElementSibling;if(new Date()>=new Date(o.dataset.until+'T00:00:00'))o.remove();})();</script>
         <div class="pricing-grid">
           <div class="pricing-card">
             <div class="pricing-header">
